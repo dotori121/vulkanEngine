@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\main.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\main.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/main.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\application.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\application.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/application.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/application.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\keyboard_movement_controller.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\keyboard_movement_controller.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/keyboard_movement_controller.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/keyboard_movement_controller.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_camera.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_camera.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_camera.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_camera.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_device.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_device.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_device.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_device.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_model.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_model.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_model.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_model.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_pipeline.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_pipeline.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_pipeline.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_pipeline.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_renderer.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_renderer.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_renderer.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_renderer.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_swap_chain.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_swap_chain.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_swap_chain.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_swap_chain.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\lve_window.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\lve_window.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/lve_window.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/lve_window.cpp.obj"
+},
+{
+  "directory": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/build",
+  "command": "C:\\PROGRA~1\\msys64\\mingw64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/01_VulkanEngine.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\01_VulkanEngine.dir\\src\\simple_render_system.cpp.obj -c C:\\Users\\JoonhaLee\\Documents\\02_Work\\02_Lab\\01_VulkanEngine\\src\\simple_render_system.cpp",
+  "file": "C:/Users/JoonhaLee/Documents/02_Work/02_Lab/01_VulkanEngine/src/simple_render_system.cpp",
+  "output": "CMakeFiles/01_VulkanEngine.dir/src/simple_render_system.cpp.obj"
+}
+]
